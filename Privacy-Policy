@@ -1,0 +1,57 @@
+# Privacy Policy for DELIVERYFOR Customer App
+
+**Last updated: January 2, 2026**
+
+## Information We Collect
+
+### Camera Access
+Our app requests camera permission to allow users to:
+- Take photos of delivery documents and receipts
+- Capture proof-of-delivery images
+- Document package conditions before and after delivery
+
+Camera data is used solely for delivery verification purposes and is not stored permanently on our servers unless explicitly uploaded by the user as part of an order.
+
+### Location Information
+We collect location data to:
+- Provide accurate delivery tracking
+- Calculate delivery distances and costs
+- Show driver locations in real-time
+
+### Personal Information
+We collect:
+- Name, email, and phone number during registration
+- Delivery addresses and contact information
+- Order details and delivery preferences
+
+## How We Use Your Information
+
+- **Service Delivery**: To process and complete delivery requests
+- **Communication**: To send order updates and notifications
+- **Verification**: To confirm delivery completion with photos
+- **Improvement**: To enhance our service quality
+
+## Data Storage and Security
+
+- Personal data is stored securely on Firebase servers
+- Camera images are only stored if uploaded as part of delivery documentation
+- We implement industry-standard security measures
+- Data is retained only as long as necessary for service provision
+
+## Your Rights
+
+You have the right to:
+- Access your personal data
+- Correct inaccurate information
+- Request data deletion
+- Opt-out of marketing communications
+
+## Contact Us
+
+For privacy-related questions, contact us at:
+- Email: privacy@deliveryfor.com
+- Phone: [Your phone number]
+
+## Changes to This Policy
+
+We may update this privacy policy from time to time. Users will be notified of significant changes.
